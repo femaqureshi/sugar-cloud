@@ -22,3 +22,9 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+<<<<<<< HEAD
+=======
+
+# env
+.env
+>>>>>>> 4ee133f (Connect app with Supabase)

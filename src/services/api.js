@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 import seed from '../../db.json'
 
 const BASE = 'http://localhost:5000'
@@ -73,3 +74,46 @@ export const api = {
   updateOrder: (id, data) => request('orders', { method: 'PUT', id, body: data }),
   deleteOrder: (id) => request('orders', { method: 'DELETE', id }),
 }
+=======
+import { supabase } from '../lib/supabase'
+
+async function list(table) {
+  const { data, error } = await supabase.from(table).select('*').order('id', { ascending: true })
+  if (error) {
+    console.error(`[api] load ${table} failed:`, error.message)
+    return []
+  }
+  return data
+}
+
+async function create(table, body) {
+  const { id: _id, ...row } = body
+  const { data, error } = await supabase.from(table).insert(row).select().single()
+  if (error) throw error
+  return data
+}
+
+async function update(table, id, body) {
+  const { id: _id, ...row } = body
+  const { data, error } = await supabase.from(table).update(row).eq('id', id).select().single()
+  if (error) throw error
+  return data
+}
+
+async function remove(table, id) {
+  const { error } = await supabase.from(table).delete().eq('id', id)
+  if (error) throw error
+  return {}
+}
+
+export const api = {
+  getPastries: () => list('pastries'),
+  createPastry: (data) => create('pastries', data),
+  updatePastry: (id, data) => update('pastries', id, data),
+  deletePastry: (id) => remove('pastries', id),
+  getOrders: () => list('orders'),
+  createOrder: (data) => create('orders', data),
+  updateOrder: (id, data) => update('orders', id, data),
+  deleteOrder: (id) => remove('orders', id),
+}
+>>>>>>> 4ee133f (Connect app with Supabase)
