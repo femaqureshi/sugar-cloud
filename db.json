@@ -1,0 +1,210 @@
+{
+  "pastries": [
+    {
+      "id": 1,
+      "name": "Biscoff Cookie",
+      "category": "Cookies",
+      "price": 350,
+      "image": "https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=700&q=80",
+      "inStock": true,
+      "bestSeller": true,
+      "description": "The one that drips: caramelised biscuit spread in a chewy centre."
+    },
+    {
+      "id": 2,
+      "name": "Classic Choc Chip",
+      "category": "Cookies",
+      "price": 300,
+      "image": "https://images.unsplash.com/photo-1558961363-fa8fdf82db35?w=700&q=80",
+      "inStock": true,
+      "bestSeller": false,
+      "description": "Crispy edges, gooey middle, loaded with chocolate chunks."
+    },
+    {
+      "id": 3,
+      "name": "Red Velvet Cookie",
+      "category": "Cookies",
+      "price": 350,
+      "image": "https://images.unsplash.com/photo-1590080875515-8a3a8dc5735e?w=700&q=80",
+      "inStock": true,
+      "bestSeller": false,
+      "description": "Soft red velvet dough with white chocolate pools."
+    },
+    {
+      "id": 4,
+      "name": "Sprinkle Glazed Donut",
+      "category": "Donuts",
+      "price": 220,
+      "image": "https://images.unsplash.com/photo-1551024601-bec78aea704b?w=700&q=80",
+      "inStock": true,
+      "bestSeller": true,
+      "description": "Pillowy donut, pink glaze and rainbow sprinkles."
+    },
+    {
+      "id": 5,
+      "name": "Chocolate Dipped Donut",
+      "category": "Donuts",
+      "price": 240,
+      "image": "https://images.unsplash.com/photo-1533910534207-90f31029a78e?w=700&q=80",
+      "inStock": true,
+      "bestSeller": false,
+      "description": "Fluffy ring dunked in glossy dark chocolate."
+    },
+    {
+      "id": 6,
+      "name": "Fudge Brownie",
+      "category": "Brownies",
+      "price": 320,
+      "image": "https://images.unsplash.com/photo-1564355808539-22fda35bed7e?w=700&q=80",
+      "inStock": true,
+      "bestSeller": true,
+      "description": "Dense, fudgy and crackly on top. Pure chocolate."
+    },
+    {
+      "id": 7,
+      "name": "Salted Caramel Brownie",
+      "category": "Brownies",
+      "price": 380,
+      "image": "https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=700&q=80",
+      "inStock": true,
+      "bestSeller": false,
+      "description": "Chocolate brownie with a salted caramel ribbon."
+    },
+    {
+      "id": 8,
+      "name": "Strawberry Dream Cake",
+      "category": "Cakes",
+      "price": 2800,
+      "image": "https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=700&q=80",
+      "inStock": true,
+      "bestSeller": true,
+      "description": "Vanilla sponge, fresh strawberries and whipped cream."
+    },
+    {
+      "id": 9,
+      "name": "Red Velvet Slice",
+      "category": "Cakes",
+      "price": 650,
+      "image": "https://images.unsplash.com/photo-1565958011703-44f9829ba187?w=700&q=80",
+      "inStock": true,
+      "bestSeller": false,
+      "description": "Velvety red sponge with cream cheese frosting."
+    },
+    {
+      "id": 10,
+      "name": "Pink Cloud Cupcakes",
+      "category": "Cupcakes",
+      "price": 450,
+      "image": "https://images.unsplash.com/photo-1587668178277-295251f900ce?w=700&q=80",
+      "inStock": true,
+      "bestSeller": true,
+      "description": "Swirled strawberry buttercream on vanilla cupcakes."
+    },
+    {
+      "id": 11,
+      "name": "Butter Croissant",
+      "category": "Pastries",
+      "price": 300,
+      "image": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=700&q=80",
+      "inStock": true,
+      "bestSeller": false,
+      "description": "Flaky, golden, baked fresh every morning."
+    },
+    {
+      "id": 12,
+      "name": "Lemon Tart",
+      "category": "Pastries",
+      "price": 400,
+      "image": "https://images.unsplash.com/photo-1488477181946-6428a0291777?w=700&q=80",
+      "inStock": false,
+      "bestSeller": false,
+      "description": "Zesty lemon curd in a buttery shortcrust shell."
+    }
+  ],
+  "orders": [
+    {
+      "id": 1,
+      "type": "custom",
+      "email": "",
+      "customerName": "Ayesha Khan",
+      "phone": "03001234567",
+      "flavor": "Strawberry",
+      "size": "2 lb",
+      "message": "Happy Birthday Sara!",
+      "pickupDate": "2026-12-05",
+      "items": [],
+      "total": 0,
+      "status": "Delivered"
+    },
+    {
+      "id": 2,
+      "type": "cart",
+      "email": "",
+      "customerName": "Hamza Ali",
+      "phone": "03111234567",
+      "flavor": "",
+      "size": "",
+      "message": "Please box separately",
+      "pickupDate": "2026-12-02",
+      "pickupTime": "12pm – 2pm",
+      "items": [
+        {
+          "id": 3,
+          "name": "Red Velvet Cookie",
+          "price": 350,
+          "qty": 2
+        }
+      ],
+      "total": 700,
+      "status": "Baking"
+    },
+    {
+      "type": "cart",
+      "email": "customer@sugarcloud.com",
+      "customerName": "Sweet Customer",
+      "phone": "48365846573",
+      "flavor": "",
+      "size": "",
+      "message": "dc",
+      "pickupDate": "2026-11-27",
+      "pickupTime": "10am – 12pm",
+      "items": [
+        {
+          "id": 1,
+          "name": "Biscoff Cookie",
+          "price": 350,
+          "qty": 1
+        },
+        {
+          "id": 2,
+          "name": "Classic Choc Chip",
+          "price": 300,
+          "qty": 1
+        },
+        {
+          "id": 3,
+          "name": "Red Velvet Cookie",
+          "price": 350,
+          "qty": 1
+        }
+      ],
+      "total": 1000,
+      "status": "Baking",
+      "id": 3
+    },
+    {
+      "type": "custom",
+      "email": "customer@sugarcloud.com",
+      "customerName": "bfdb",
+      "phone": "03264784737",
+      "flavor": "Chocolate",
+      "size": "1 lb",
+      "message": "rrgv",
+      "pickupDate": "2026-12-22",
+      "items": [],
+      "total": 0,
+      "status": "Baking",
+      "id": 4
+    }
+  ]
+}
